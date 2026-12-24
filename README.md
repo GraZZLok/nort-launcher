@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GraZZLok/nort-launcher/releases/latest/download/NoRT_Launcher_Setup.exe"><img src="assets/download_en.png" alt="Download NoRT Launcher" width="320"></a>
+  <a href="https://github.com/GraZZLok/nort-launcher/releases/latest/download/NoRT_Launcher_Setup.exe"><img src="assets/download_en.png" alt="Download NoRT Launcher" width="300"></a>
   &nbsp;
-  <a href="https://github.com/GraZZLok/nort-launcher/releases/latest/download/NoRT_Launcher_Setup.exe"><img src="assets/download_ru.png" alt="Скачать NoRT Launcher" width="320"></a>
+  <a href="https://github.com/GraZZLok/nort-launcher/releases/latest/download/NoRT_Launcher_Setup.exe"><img src="assets/download_ru.png" alt="Скачать NoRT Launcher" width="300"></a>
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshot_en.png" alt="NoRT Launcher window" width="380">
+  <img src="assets/screenshot_en.png" alt="NoRT Launcher window" width="310">
   &nbsp;
-  <img src="assets/screenshot_ru.png" alt="Окно NoRT Launcher" width="380">
+  <img src="assets/screenshot_ru.png" alt="Окно NoRT Launcher" width="310">
 </p>
 
 <p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
