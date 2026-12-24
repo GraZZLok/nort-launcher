@@ -44,9 +44,10 @@ Input latency grows a bit. To reduce it:
   * if it still bothers you, turn FSR frame generation off.
 
 Reports and updates (internet needed)
-- If "Save a report after playing" is ticked (SendReports=1), after you quit the game the launcher saves a zip
-  to the reports folder: logs, a copy of the game settings, launcher.ini and PC info (Windows, CPU, GPU, RAM,
-  list of files in the game folder). Nothing is uploaded: attach the zip to an issue at
+- If "Send a report to the developer after playing" is ticked (SendReports=1, off by default), after you quit
+  the game the launcher builds a zip: logs, a copy of the game settings, launcher.ini and PC info (Windows, CPU,
+  GPU, RAM, list of files in the game folder, computer name) and sends it to the developer. Personal files are
+  not sent. A copy stays in the reports folder; you can attach it to an issue at
   https://github.com/GraZZLok/nort-launcher/issues
 - The "Update" button downloads a new version of the launcher and the layer and verifies checksums. On start the
   launcher checks for updates itself and shows it at the bottom of the window. The game must be closed while updating.
