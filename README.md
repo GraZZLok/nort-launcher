@@ -15,6 +15,12 @@
   <a href="https://github.com/GraZZLok/nort-launcher/releases"><img src="https://img.shields.io/github/downloads/GraZZLok/nort-launcher/total?color=2d2420" alt="downloads"></a>
 </p>
 
+<p align="center">
+  <img src="assets/screenshot_en.png" alt="NoRT Launcher window" width="380">
+  &nbsp;
+  <img src="assets/screenshot_ru.png" alt="Окно NoRT Launcher" width="380">
+</p>
+
 <p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
 
 ---
@@ -23,7 +29,6 @@
 
 **NoRT Launcher** starts **DOOM: The Dark Ages** on graphics cards that have no hardware ray tracing, such as the GTX 1050 Ti, GTX 1060/1070/1080 and GTX 16xx. The game normally refuses to run on them.
 
-<img src="assets/screenshot_en.png" alt="NoRT Launcher window" width="380" align="right">
 
 ### What it does
 - **Emulates ray tracing** on regular compute shaders through its own Vulkan layer, or turns RT off entirely for more fps.
@@ -49,15 +54,12 @@ GTX 1050 Ti 4 GB + i5-9400, low settings:
 - Close Discord, browsers and overlays before playing. They take video memory that a 4 GB card needs.
 - To report a problem, tick **Save a report after playing**, play, and attach the zip from the `reports` folder to a new [issue](https://github.com/GraZZLok/nort-launcher/issues).
 
-<br clear="right">
-
 ---
 
 ## Русский
 
 **NoRT Launcher** запускает **DOOM: The Dark Ages** на видеокартах без аппаратной трассировки лучей: GTX 1050 Ti, GTX 1060/1070/1080, GTX 16xx. Обычно игра на них не запускается.
 
-<img src="assets/screenshot_ru.png" alt="Окно NoRT Launcher" width="380" align="right">
 
 ### Что умеет
 - **Эмулирует трассировку лучей** на обычных вычислительных шейдерах через собственный Vulkan-слой. Или полностью отключает RT ради fps.
@@ -82,8 +84,6 @@ GTX 1050 Ti 4 ГБ + i5-9400, низкие настройки:
 - Для прибавки fps в меню игры: **Параметры → Изображение → Метод масштабирования: FSR, FSR Баланс, Создание кадров FSR: Вкл**.
 - Перед игрой закройте Discord, браузеры и оверлеи. Они занимают видеопамять, которой на 4 ГБ и так мало.
 - Чтобы сообщить о проблеме, поставьте галочку **«Сохранять отчёт после игры»**, поиграйте и приложите zip из папки `reports` к новому [обращению](https://github.com/GraZZLok/nort-launcher/issues).
-
-<br clear="right">
 
 ---
 
