@@ -55,6 +55,8 @@ Reports and updates (internet needed)
   GPU, RAM, list of files in the game folder, computer name) and sends it to the developer. Personal files are
   not sent. A copy stays in the reports folder; you can attach it to an issue at
   https://github.com/GraZZLok/nort-launcher/issues
+  If the box is not ticked and the game closes with an error, the launcher asks whether to send that report.
+  Nothing is sent without your consent.
 - The "Update" button downloads a new version of the launcher and the layer and verifies checksums. On start the
   launcher checks for updates itself and shows it at the bottom of the window. The game must be closed while updating.
 
