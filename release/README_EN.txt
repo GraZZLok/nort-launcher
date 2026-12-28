@@ -30,6 +30,12 @@ Important: do NOT run the launcher or the game as administrator (and untick that
 DOOMTheDarkAges.exe properties, "Compatibility" tab). With admin rights Windows does not load the
 emulation layer, and the game will say the graphics card does not support ray tracing.
 
+If you own the game on Steam
+Start Steam and sign in first, then press PLAY in the launcher. If the game still closes or says the graphics card is
+not supported: Steam -> DOOM: The Dark Ages -> Properties -> General -> Launch Options, paste
+  "full path\DoomLauncher.exe" %command%
+(the launcher offers to copy the ready line). After that, Play in Steam opens NoRT Launcher.
+
 FSR frame generation (recommended for GTX 10xx: about twice as many frames on screen)
 Once, in the game menu: Settings -> Video ->
   * Upscaling method: FSR;
