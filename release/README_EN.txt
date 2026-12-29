@@ -30,6 +30,16 @@ Important: do NOT run the launcher or the game as administrator (and untick that
 DOOMTheDarkAges.exe properties, "Compatibility" tab). With admin rights Windows does not load the
 emulation layer, and the game will say the graphics card does not support ray tracing.
 
+Processor
+The game needs AVX2 instructions: Intel Core i5/i7 4th gen or newer, Xeon E5 v3 or newer, AMD Ryzen. On older ones
+(for example i5-3570, i7-3770) it crashes while loading a level, and the launcher cannot fix that. The launcher warns
+you about such a processor before starting the game.
+
+If you tried another way to run the game without RT before
+Such methods put their own vulkan-1.dll into the game folder, and the game crashes with it. The launcher disables that
+file before starting the game: it is not deleted, only renamed to vulkan-1.dll.nort_off. To go back to the other method,
+restore the original file name.
+
 If you own the game on Steam
 Start Steam and sign in first, then press PLAY in the launcher. If the game still closes or says the graphics card is
 not supported: Steam -> DOOM: The Dark Ages -> Properties -> General -> Launch Options, paste
