@@ -52,7 +52,9 @@ Once, in the game menu: Settings -> Video ->
   * FSR: Balanced (or Performance if fps is low);
   * FSR frame generation: On;
   * press R (Apply) and confirm.
-The game remembers it. Other graphics settings are best set to Low.
+The game remembers it. The launcher (since build 17) fixes a game bug that showed copies of frames
+instead of generated ones. To turn the fix off: FGFix=0 in launcher.ini.
+Other graphics settings are best set to Low.
 Input latency grows a bit. To reduce it:
   * Vertical sync: Off (triple buffering adds latency);
   * NVIDIA Reflex: On;

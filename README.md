@@ -34,6 +34,7 @@
 - **Emulates ray tracing** on regular compute shaders through its own Vulkan layer, or turns RT off entirely for more fps.
 - **Emulates FP16** math on cards without fast half precision.
 - **Saves video memory** on 4 GB cards: smaller texture cache, lower render resolution, a list of programs that eat VRAM.
+- **Fixes FSR frame generation**: the game shows copies of frames instead of generated ones; the launcher corrects this.
 - **Reports and updates**: optional reports to the developer; the Update button downloads the new version and checks its checksums.
 - **Two languages**: English and Russian, switched in the window.
 
@@ -65,6 +66,7 @@ GTX 1050 Ti 4 GB + i5-9400, low settings:
 - **Эмулирует трассировку лучей** на обычных вычислительных шейдерах через собственный Vulkan-слой. Или полностью отключает RT ради fps.
 - **Эмулирует FP16** на картах без быстрых вычислений половинной точности.
 - **Экономит видеопамять** на картах с 4 ГБ: меньше кэш текстур, ниже разрешение рендера, показывает программы, которые занимают видеопамять.
+- **Исправляет генерацию кадров FSR**: игра вместо промежуточных кадров показывает копии, лаунчер это чинит.
 - **Отчёты и обновления**: отчёт разработчику по желанию; кнопка «Обновить» скачивает новую версию и проверяет контрольные суммы.
 - **Два языка**: русский и английский, переключаются в окне.
 
