@@ -53,8 +53,8 @@ Once, in the game menu: Settings -> Video ->
   * FSR frame generation: On;
   * press R (Apply) and confirm.
 The game remembers it. The launcher (since build 17) fixes a game bug that showed copies of frames
-instead of generated ones. So far this works only on older game versions that have the amd-ffx folder;
-for the latest version the launcher collects data into the report. To turn the fix off: FGFix=0 in launcher.ini.
+instead of generated ones. The fix is new for the latest game version; if something looks wrong,
+please send a report. To turn the fix off: FGFix=0 in launcher.ini.
 Other graphics settings are best set to Low.
 Input latency grows a bit. To reduce it:
   * Vertical sync: Off (triple buffering adds latency);
